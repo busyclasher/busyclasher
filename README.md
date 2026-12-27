@@ -19,9 +19,18 @@ match on 45 test crops. I also added the ElevenLabs voices.
 ### 🤿 [Deep Dive](https://github.com/busyclasher/stacklion) · [Play](https://deep-dive-virid-pi.vercel.app)
 A pixel-art browser game for practising coding interview questions.
 
-### 📮 [PastPort](https://github.com/busyclasher/past-port) · [Demo](https://past-port-ten.vercel.app)
-Explore Toa Payoh's past through then-and-now photos, stamps and reflections.
-Built for the Common Ground hackathon.
+### 🗺️ [TripCanvas](https://github.com/shaunliew/trip-canvas) · [Video](https://www.youtube.com/watch?v=EoAxPk6OCdo)
+🏆 **Winner, Sea x OpenAI Regional Codex Hackathon (Singapore).** Team project.
+
+An AI travel planner that turns saved Instagram Reels into a mapped day-by-day
+trip, with hotel payment that only runs after you approve it.
+
+### 🏭 [Smart Tool Log Parser](https://github.com/busyclasher/log-parser-tool)
+🏆 **Winner, Micron AI Challenge, National AI Student Challenge 2026.** Team
+project, with the app built by my teammate Jovan Wang.
+
+Classifies semiconductor equipment logs with LLMs, flags anomalies and sends
+uncertain cases to a human reviewer.
 
 ## Tools
 Python · TypeScript · C++ · PaddleOCR · ElevenLabs · Docker · Git
