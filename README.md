@@ -6,7 +6,7 @@ LinkedIn (https://www.linkedin.com/in/cody-t-733a38252/) · CallBridge (https://
 
 ## Selected projects
 
-### Bus EDS Reader (https://github.com/busyclasher/P1-14_CVDL_EDS_BusReader) · Live app (https://eds-reader.livelystone-f8250308.southeastasia.azurecontainerapps.io/)
+### Bus EDS Reader - Live app (https://eds-reader.livelystone-f8250308.southeastasia.azurecontainerapps.io/)
 
 A four-person team project that reads Singapore bus destination signs aloud for blind and low-vision commuters. I compared OCR engines, fine-tuned PaddleOCR and added ElevenLabs voices and display changes for low-vision users. Exact match rose from 64.4% to 82.2% on 45 legible test crops used in model selection. Evaluation details (https://github.com/busyclasher/P1-14_CVDL_EDS_BusReader#8-results)
 
